@@ -6,3 +6,6 @@ Branches:
 - main
 - develop
 - feature
+## Funcionalidade Login
+
+Funcionalidade criada na branch feature/login.
